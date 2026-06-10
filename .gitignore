@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Model weights and quantized artifacts
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.awq
+*.npz
+
+# Hugging Face / dataset caches
+.cache/
+hf_cache/
+datasets_cache/
+
+# Benchmark scratch output (curated results in results/ are committed)
+results/raw/
+results/*.csv
+results/*.png
+*.tmp.json
+
+# GPU profiling artifacts
+*.nsys-rep
+*.sqlite
+*.qdrep
+*.ncu-rep
+nsight_logs/
+
+# Logs
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp

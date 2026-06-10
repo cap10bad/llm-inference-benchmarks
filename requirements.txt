@@ -1,0 +1,11 @@
+vllm>=0.21.0
+llama-cpp-python>=0.3.8
+auto-gptq>=0.7.1
+autoawq>=0.2.8
+transformers>=4.51.0
+torch>=2.6.0
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+datasets>=2.19.0
+accelerate>=1.0.0
